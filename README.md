@@ -105,9 +105,9 @@ Buenas prácticas de código	Legibilidad, modularización, semántica	10%
 Sustentación técnica	Explicación y funcionamiento del proyecto	20%
 👥 Autores
 
-Andrés [Tu Apellido]
+Andrés Carrascal
+Franklin Hernandez
 
-[Segundo Integrante si aplica]
 
 Repositorio público en GitHub:
 📦 https://github.com/Andres141106/SBK-Protecion.git
