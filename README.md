@@ -107,7 +107,10 @@ Sustentación técnica	Explicación y funcionamiento del proyecto	20%
 
 Andrés Carrascal
 Franklin Hernandez
+<<<<<<< HEAD
 
+=======
+>>>>>>> ef88fb00e523b43df53f3e3445a08bad3489d603
 
 Repositorio público en GitHub:
 📦 https://github.com/Andres141106/SBK-Protecion.git
